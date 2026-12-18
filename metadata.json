@@ -1,0 +1,8 @@
+{
+  "name": "Assimil: Latin Without Toil — English Kindle Edition",
+  "description": "Complete, unabridged English edition of C. Desessard's Assimil – Le Latin Sans Peine, translated directly from Latin with calibrated Assimil pedagogy and downloadable 6-inch E-Ink Kindle PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

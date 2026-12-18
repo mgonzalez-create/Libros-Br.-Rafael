@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Cormorant Garamond", Georgia, serif;
+    --font-serif: "Source Serif 4", Georgia, serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    --bg-canvas: #FBF9F5;
+    --bg-surface: #EBE6DF;
+    --ink-primary: #1C1917;
+    --ink-muted: #57534E;
+    --accent-lapis: #1E3A8A;
+    --accent-bronze: #78350F;
+    --border-hairline: #D6D0C6;
+  }
+
+  html {
+    font-family: var(--font-serif);
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    scroll-behavior: smooth;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-book {
+  font-family: var(--font-serif);
+}
+
+.font-index {
+  font-family: var(--font-mono);
+}
+
+/* Subtle E-Ink texture and crisp hairline table styling */
+.eink-screen {
+  background-color: #F4F3EE;
+  background-image: radial-gradient(rgba(28, 25, 23, 0.025) 1px, transparent 0);
+  background-size: 3px 3px;
+}
+
+.latin-tonic strong,
+.latin-tonic b {
+  font-weight: 700;
+  color: #11100F;
+}
